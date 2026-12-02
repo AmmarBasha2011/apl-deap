@@ -1,0 +1,20 @@
+{
+  "name": "deap",
+  "package": "deap",
+  "version": "1.0.0",
+  "title": "مكتبة deap — الخوارزميات التطورية للغة APL",
+  "description": "الخوارزميات التطورية. كلمات عربية للغة APL تلف حزمة deap.",
+  "entry": "deap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deap"
+}
